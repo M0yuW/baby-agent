@@ -165,6 +165,21 @@
 
 ---
 
+
+## 🐍 Python 版本
+
+项目已新增 Python 版本实现（章节结构与 Go 版对齐），见 `python/` 目录。
+
+快速体验：
+
+```bash
+pip install -e .
+python -m ch01.main -q "hello"
+```
+
+更多说明参考：`python/README.md`。
+
+---
 ## 🛠 开发环境准备
 
 1.  **安装 Go:** 确保本地已安装 Go 1.24 或更高版本。
